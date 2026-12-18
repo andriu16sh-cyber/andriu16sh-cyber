@@ -12,12 +12,9 @@ Build and upgrade defensive towers, command heroes, defeat powerful bosses, and 
 
 [Website](https://forest-warden-project.oakimpala4.chatgpt.site) · [Acquisition listing](https://www.sideprojectors.com/project/116564/forest-warden)
 ### TRASH EMPIRE
-Recycling and business management game for Android.
-
 Collect materials, build production chains, restore items,
 manage workers, and improve the neighborhood.
 
-**Technology:** Godot · GDScript
 **Status:** Sold
 
 ### Tivvo Workshop
